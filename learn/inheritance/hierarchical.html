@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class A
+        {
+            m1()
+            {
+                console.log('Parent class method m1');
+            }
+        }
+        class B extends A
+        {
+            m2()
+            {
+                console.log('Child class method m2');
+            }
+        }
+        class C extends A//hierarichal inheritance
+        {
+            m3()
+            {
+                console.log('Child class method m3')
+            }
+        }
+        //new A();//default constructor called when object created
+        let b=new B();//creating object of class B 
+        b.m1();
+        b.m2();
+        let c=new C();//creating object of class C
+        c.m1();
+        //c.m2();//can access only m1 and m3 in m3 class,indicating hierarchical inheritance
+        c.m3();
+    </script>
+</body>
+</html>

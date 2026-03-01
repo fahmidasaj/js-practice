@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class A//multiple inheritance(parent of B)
+        {
+            m1()
+            {
+                console.log('Parent class method m1');
+            }
+        }
+        class B extends A//multiple inheritance(parent of C)
+        {
+            m2()
+            {
+                console.log('Child class method m2');
+            }
+        }
+        class C extends B//multiple inheritance
+        {
+            m3()
+            {
+                console.log('Child class method m3')
+            }
+        }
+        new A();//default constructor called when object created
+        let b=new B();//creating object of class B 
+        b.m1();
+        b.m2();
+        let c=new C();//creating object of class C
+        c.m1();
+        c.m2();//can access both m2,m1 in m3 class,indicating multiple inheritance
+        c.m3();
+        
+    </script>
+</body>
+</html>
